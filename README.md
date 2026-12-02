@@ -1,20 +1,166 @@
-<h1 align="center">Hi 👋, I'm Lokesh Janakiraman</h1>
-<h3 align="center">Software Developer | Python, React.js, AI Applications & Full Stack Development</h3>
-<h3 align="left">About:</h3>
-<p>Python Developer with experience building data-driven and AI-assisted applications using Python, JavaScript, REST APIs, SQL, and React.js. Skilled in API integration, data processing workflows, debugging, and backend application development with strong interest in automation, AI integrations, and scalable software systems.</p>
-
-
-- 🔭 I’m currently working on **AI-powered Full Stack Applications**
-
-- 🌱 I’m currently learning **Docker, CI/CD, Cloud Technologies, LLM Applications and System Design**
-
-- 📫 How to reach me **lokeshjcs@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/lokesh-jcs" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/lokesh-jcs" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/navbjrd5py/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/navbjrd5py/" height="30" width="40" /></a>
+<!-- ════════════════════════  HEADER  ════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Lokesh%20Janakiraman&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=I%20turn%20coffee%20into%20APIs%20and%20bugs%20into%20%E2%80%9Cfeatures%E2%80%9D&descAlignY=58&descSize=16" width="100%"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Software+Developer+%F0%9F%9A%80;Python+%7C+React+%7C+AI+Applications;Building+LLM+agents+that+review+my+code+%F0%9F%A4%96;...so+I+can+blame+them+instead+%F0%9F%98%85;Currently+in+Canada+%F0%9F%87%A8%F0%9F%87%A6+%E2%9D%84%EF%B8%8F" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://my-portfolio-three-zeta-56.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/lokesh-jcs"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://leetcode.com/u/navbjrd5py/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+  <a href="mailto:lokeshjcs@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=LOKESHJANI&style=for-the-badge&color=2c5364&label=Profile+views" />
+</p>
+
+---
+
+## 🧑‍💻 `whoami`
+
+```python
+class Lokesh:
+    role        = "Software Developer"
+    location    = "Canada 🇨🇦  (yes, it's cold. no, I don't own a moose)"
+    languages   = ["Python", "JavaScript", "SQL", "Java", "C/C++"]
+    builds      = ["AI-powered full-stack apps", "REST APIs", "data pipelines", "LLM agents"]
+    learning    = ["Docker", "CI/CD", "Cloud", "LLM apps", "System Design"]
+    fuel        = "☕ coffee → code → ☕ coffee"
+    fun_fact    = "My code works on my machine. I'm working on shipping my machine."
+
+    def ask_me_about(self):
+        return ["Python", "React", "AWS serverless", "AI agents", "why my last commit says 'final_final_v3'"]
+
+    def hire(self):
+        return "📫 lokeshjcs@gmail.com — I promise to write tests. Eventually. Mostly."
+```
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎙️ [Voice → Blog Generator](https://github.com/LOKESHJANI/aws-voice-to-blog)
+Talk for a minute, get a published blog post. A **fully serverless AI pipeline** on AWS: speech goes in, a formatted blog post comes out, live on the web in **under 60 seconds**.
+
+`S3` · `Lambda` · `Transcribe` · `Bedrock (Nova Lite)` · `API Gateway` · `IAM` · `CloudWatch`
+
+> *Finally, a way to blog without typing. My keyboard is grateful.*
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 [PR Review Agent](https://github.com/LOKESHJANI/pr-review-agent) &nbsp;`🚧 in progress`
+An autonomous pull-request reviewer: a **multi-agent LLM pipeline** that hunts for bugs, suggests tests, improves docs, then posts a structured review on GitHub.
+
+`FastAPI` · `LangGraph` · `Claude API` · `PostgreSQL` · `SSE` · `Docker`
+
+> *Code review, but the reviewer never gets tired of your 400-line PRs.*
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🫀 [Arrhythmia Time-Series Prediction](https://github.com/LOKESHJANI/Arrhythmia_timeseries_prediction)
+Machine learning on ECG signal data to detect heart-rhythm irregularities from time-series patterns.
+
+`Python` · `Deep Learning` · `Time Series`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎣 [Phishing Detection](https://github.com/LOKESHJANI/phishing-detection)
+Classifying malicious URLs and messages before they classify *you* as a victim.
+
+`Python` · `Machine Learning` · `Security`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <b>Languages</b><br/>
+  <img src="https://skillicons.dev/icons?i=python,js,java,c,cpp,html,css&theme=dark" />
+</p>
+<p align="center">
+  <b>Frameworks & AI / ML</b><br/>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,tailwind,bootstrap,pytorch,tensorflow,sklearn&theme=dark" />
+</p>
+<p align="center">
+  <b>Cloud, Data & DevOps</b><br/>
+  <img src="https://skillicons.dev/icons?i=aws,docker,postgres,mysql,mongodb,sqlite,git,github,vercel&theme=dark" />
+</p>
+<p align="center">
+  <b>Design & Other</b><br/>
+  <img src="https://skillicons.dev/icons?i=figma,ps,unity,vscode,linux&theme=dark" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=LOKESHJANI&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LOKESHJANI&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=LOKESHJANI&theme=tokyonight&hide_border=true" />
+</p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LOKESHJANI&theme=tokyo-night&hide_border=true&area=true" />
+</p>
+
+---
+
+## 🐍 Watch the snake eat my contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LOKESHJANI/LOKESHJANI/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/LOKESHJANI/LOKESHJANI/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+<p align="center"><i>(It's a Python developer's snake. Obviously.)</i></p>
+
+---
+
+## 😂 My Developer Life, Honestly
+
+| Situation | Me |
+|---|---|
+| Code works on the first try | 😨 *"What did I break?"* |
+| Code fails on the first try | 😌 *"Ah yes, normal."* |
+| `git commit -m "fix"` | 🔁 × 47 |
+| Stack Overflow is down | 🪦 *Productivity: 0%* |
+| AI writes my code | 🤖 *Me reviewing the AI that reviews my code* |
+| Deploying on Friday | 🔥 *Character building* |
+
+<p align="center">
+  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Random dev joke" />
+</p>
+
+---
+
+## 🤝 Let's Build Something
+
+I'm **open to software development, data, and AI roles**. If you need someone who can wire up an API, wrangle a dataset, deploy it to the cloud, *and* make the README look this good, let's talk.
+
+<p align="center">
+  <a href="mailto:lokeshjcs@gmail.com"><img src="https://img.shields.io/badge/Say%20hi-lokeshjcs%40gmail.com-36BCF7?style=for-the-badge&logo=maildotru&logoColor=white"/></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%"/>
+</p>
